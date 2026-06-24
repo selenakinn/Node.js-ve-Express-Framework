@@ -1,0 +1,195 @@
+{
+  "results": {
+    "tool": {
+      "name": "jest"
+    },
+    "summary": {
+      "tests": 16,
+      "passed": 16,
+      "failed": 0,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1782328243528,
+      "stop": 1782328245322
+    },
+    "tests": [
+      {
+        "name": "[0] sanity check",
+        "duration": 3,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [POST] /api/users [1] yeni kullanıcıyla cevap veriyor",
+        "duration": 65,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [POST] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [POST] /api/users [2] veritabanına yeni kullanıcı ekliyor",
+        "duration": 7,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [POST] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [POST] /api/users [3] doğru HTTP durum kodu dönüyor",
+        "duration": 6,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [POST] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [POST] /api/users [4] doğr durum kodu ve doğrulama mesajını içeriyor",
+        "duration": 16,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [POST] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [GET] /api/users [5] tüm kullanıcıları alabiliyor",
+        "duration": 8,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [GET] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [GET] /api/users [6] doğru kullanıcıları alabiliyor",
+        "duration": 6,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [GET] /api/users"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [GET] /api/users/:id [7] doğru kullanıcıyla cevap veriyor",
+        "duration": 10,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [GET] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [GET] /api/users/:id [8] yanlış idde doğru hata mesajı ve durum kodu dönüyor",
+        "duration": 6,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [GET] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [DELETE] /api/users/:id [9] silinen kullanıcıyı döndürüyor",
+        "duration": 11,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [DELETE] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [DELETE] /api/users/:id [10] deletes the user from the db",
+        "duration": 7,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [DELETE] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [DELETE] /api/users/:id [11] doğru mesaj ve durum koduyla yanıtlanıyor",
+        "duration": 7,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [DELETE] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [PUT] /api/users/:id [12] güncellenen kullanıcı dönüyor",
+        "duration": 11,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [PUT] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [PUT] /api/users/:id [13] güncellenen kullanıcı vt ye kaydediliyor",
+        "duration": 6,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [PUT] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [PUT] /api/users/:id [14] yanlış id de doğru durum kodu ve hata mesajı",
+        "duration": 6,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [PUT] /api/users/:id"
+      },
+      {
+        "name": "server.js kullanıcı uçnoktası [PUT] /api/users/:id [15] doğru durum kodu ve doğrulama hatası mesajı",
+        "duration": 17,
+        "status": "passed",
+        "rawStatus": "passed",
+        "type": "unit",
+        "filePath": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js",
+        "retries": 0,
+        "flaky": false,
+        "suite": "C:\\Users\\selen\\OneDrive\\Masaüstü\\Workintech\\fsweb-s13g1-node-api-project-1\\codegrade_mvp.test.js > server.js > kullanıcı uçnoktası > [PUT] /api/users/:id"
+      }
+    ]
+  }
+}
